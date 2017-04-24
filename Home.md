@@ -4,6 +4,8 @@ Login
 
 Register
 
+Account
+
 Bid
 
 Rate
