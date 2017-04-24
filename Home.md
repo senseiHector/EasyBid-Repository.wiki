@@ -1,13 +1,13 @@
 Welcome to the EasyBid-Repository wiki!
 
-Login
+Learn about our [Login](https://github.com/senseiHector/EasyBid-Repository/wiki/Login:-How-To) page
 
-Register
+Learn about our [Register](https://github.com/senseiHector/EasyBid-Repository/wiki/Register:-How-To) page
 
-Account
+Learn about our [Account](https://github.com/senseiHector/EasyBid-Repository/wiki/Account:-How-To) page
 
-Bid
+Learn about our [Bid](https://github.com/senseiHector/EasyBid-Repository/wiki/Bid:-How-To) page
 
-Rate
+Learn about our [Rate](https://github.com/senseiHector/EasyBid-Repository/wiki/Rate:-How-To) page
 
-Sell
+Learn about our [Sell](https://github.com/senseiHector/EasyBid-Repository/wiki/Sell:-How-To) page
