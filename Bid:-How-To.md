@@ -13,3 +13,5 @@ The bidding page shows real time information about ongoing bids. This includes a
 ## Won Bid
 
 The won bid page appears to the user who placed the highest bid on an item before the bidding ended. This page summarizes the data on the item the user just won, gives the user the option to rate the seller and overall experience and finally tells the user the shipping details for the item.
+
+[Return](https://github.com/senseiHector/EasyBid-Repository/wiki)
