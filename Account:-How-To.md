@@ -5,3 +5,5 @@ The account page displays all the information on the user currently logged into 
 ## Settings
 
 The settings page holds a form that is pre-filled with user information and allows the user to change any information they want to.
+
+[Return](https://github.com/senseiHector/EasyBid-Repository/wiki)
